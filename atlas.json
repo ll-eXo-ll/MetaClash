@@ -1,0 +1,221 @@
+{
+  "factions": {
+    "void": {
+      "display_name": "Void Faction",
+      "names": {
+        "EN": "Void Faction",
+        "DE": "Leere-Fraktion",
+        "IT": "Fazione del Vuoto",
+        "PT": "Facção do Vazio",
+        "RU": "Фракция Бездны",
+        "TR": "Hiçlik Fraksiyonu"
+      },
+      "aliases": [
+        "void", "void faction",
+        "leere", "leere-fraktion",
+        "vuoto", "fazione del vuoto",
+        "vazio", "facção do vazio", "faccao do vazio",
+        "бездна", "фракция бездны",
+        "hiçlik", "hiclik", "hiçlik fraksiyonu"
+      ],
+      "heroes": [
+        { "name": "Abel", "file": "Void Faction/Abel.png", "aliases": ["abel"] },
+        { "name": "Calamity", "file": "Void Faction/Calamity.png", "aliases": ["calamity"] },
+        { "name": "Catherine", "file": "Void Faction/Catherine.png", "aliases": ["catherine"] },
+        { "name": "Faceless Man", "file": "Void Faction/Faceless Man.png", "aliases": ["faceless man"] },
+        { "name": "Grem", "file": "Void Faction/Grem.png", "aliases": ["grem"] },
+        { "name": "Lennart", "file": "Void Faction/Lennart.png", "aliases": ["lennart"] },
+        { "name": "Mies", "file": "Void Faction/Mies.png", "aliases": ["mies"] },
+        { "name": "Nila", "file": "Void Faction/Nila.png", "aliases": ["nila"] },
+        { "name": "Olila", "file": "Void Faction/Olila.png", "aliases": ["olila"] },
+        { "name": "Skylie", "file": "Void Faction/Skylie.png", "aliases": ["skylie"] },
+        { "name": "Vlas", "file": "Void Faction/Vlas.png", "aliases": ["vlas"] },
+        { "name": "Isolde", "file": "Void Faction/Isolde.png", "aliases": ["isolde", "void moth"] },
+        { "name": "Sora", "file": "Void Faction/Sora.png", "aliases": ["sora"] },
+        { "name": "Sar & Mir", "file": "Void Faction/Sar & Mir.png", "aliases": ["sar & mir", "twins"] }
+      ]
+    },
+    "god": {
+      "display_name": "God Faction",
+      "names": {
+        "EN": "God Faction",
+        "DE": "Götter-Fraktion",
+        "IT": "Fazione degli Dei",
+        "PT": "Facção dos Deuses",
+        "RU": "Фракция Богов",
+        "TR": "Tanrı Fraksiyonu"
+      },
+      "aliases": [
+        "god", "gods", "god faction",
+        "götter", "gotter", "götter-fraktion",
+        "dei", "fazione degli dei",
+        "deuses", "facção dos deuses", "faccao dos deuses",
+        "боги", "фракция богов",
+        "tanrı", "tanri", "tanrı fraksiyonu"
+      ],
+      "heroes": [
+        { "name": "Anubis", "file": "God Faction/Anubis.png", "aliases": ["anubis"] },
+        { "name": "Fu Hsi", "file": "God Faction/Fu Hsi.png", "aliases": ["fu hsi"] },
+        { "name": "God of Souls", "file": "God Faction/God of Souls.png", "aliases": ["god of souls"] },
+        { "name": "God of Thunder", "file": "God Faction/God of Thunder.png", "aliases": ["god of thunder"] },
+        { "name": "Goddess of Life", "file": "God Faction/Goddess of Life.png", "aliases": ["goddess of life"] },
+        { "name": "Goddess of Reincarnation", "file": "God Faction/Goddess of Reincarnation.png", "aliases": ["goddess of reincarnation"] },
+        { "name": "Goddess of Truth", "file": "God Faction/Goddess of Truth.png", "aliases": ["goddess of truth"] },
+        { "name": "Nyx", "file": "God Faction/Nyx.png", "aliases": ["nyx"] },
+        { "name": "Ocean Princess", "file": "God Faction/Ocean Princess.png", "aliases": ["ocean princess"] },
+        { "name": "Valkyr", "file": "God Faction/Valkyr.png", "aliases": ["valkyr"] },
+        { "name": "Wilderness God", "file": "God Faction/Wilderness God.png", "aliases": ["wilderness god"] }
+      ]
+    },
+    "tree spirit": {
+      "display_name": "Tree Spirit Faction",
+      "names": {
+        "EN": "Tree Spirit Faction",
+        "DE": "Baumgeist-Fraktion",
+        "IT": "Fazione Spirito dell'Albero",
+        "PT": "Facção Espírito da Árvore",
+        "RU": "Фракция Духов Дерева",
+        "TR": "Ağaç Ruhu Fraksiyonu"
+      },
+      "aliases": [
+        "tree spirit", "tree spirit faction",
+        "baumgeist", "baumgeist-fraktion",
+        "spirito dell'albero", "fazione spirito dell'albero",
+        "espírito da árvore", "espirito da arvore",
+        "духи дерева", "фракция духов дерева",
+        "ağaç ruhu", "agac ruhu", "ağaç ruhu fraksiyonu"
+      ],
+      "heroes": [
+        { "name": "Faerie", "file": "Tree Spirit Faction/Faerie.png", "aliases": ["faerie"] },
+        { "name": "Fagon", "file": "Tree Spirit Faction/Fagon.png", "aliases": ["fagon"] },
+        { "name": "Farinelli", "file": "Tree Spirit Faction/Farinelli.png", "aliases": ["farinelli"] },
+        { "name": "Firefly", "file": "Tree Spirit Faction/Firefly.png", "aliases": ["firefly"] },
+        { "name": "Irene", "file": "Tree Spirit Faction/Irene.png", "aliases": ["irene"] },
+        { "name": "Leos", "file": "Tree Spirit Faction/Leos.png", "aliases": ["leos"] },
+        { "name": "Leylandor", "file": "Tree Spirit Faction/Leylandor.png", "aliases": ["leylandor"] },
+        { "name": "Mosey", "file": "Tree Spirit Faction/Mosey.png", "aliases": ["mosey"] },
+        { "name": "Nicole", "file": "Tree Spirit Faction/Nicole.png", "aliases": ["nicole"] },
+        { "name": "Nocturne", "file": "Tree Spirit Faction/Nocturne.png", "aliases": ["nocturne", "willow"] },
+        { "name": "Orquidea", "file": "Tree Spirit Faction/Orquidea.png", "aliases": ["orquidea"] },
+        { "name": "Sonia", "file": "Tree Spirit Faction/Sonia.png", "aliases": ["sonia"] },
+        { "name": "Sophia", "file": "Tree Spirit Faction/Sophia.png", "aliases": ["sophia"] },
+        { "name": "Xilan", "file": "Tree Spirit Faction/Xilan.png", "aliases": ["xilan"] },
+        { "name": "Yord", "file": "Tree Spirit Faction/Yord.png", "aliases": ["yord"] },
+        { "name": "Zephyr", "file": "Tree Spirit Faction/Zephyr.png", "aliases": ["zephyr"] }
+      ]
+    },
+    "nightfall": {
+      "display_name": "Nightfall Faction",
+      "names": {
+        "EN": "Nightfall Faction",
+        "DE": "Nachteinbruch-Fraktion",
+        "IT": "Fazione del Crepuscolo",
+        "PT": "Facção do Anoitecer",
+        "RU": "Фракция Сумерек",
+        "TR": "Alacakaranlık Fraksiyonu"
+      },
+      "aliases": [
+        "nightfall", "nightfall faction",
+        "nachteinbruch", "nachteinbruch-fraktion",
+        "crepuscolo", "fazione del crepuscolo",
+        "anoitecer", "facção do anoitecer", "faccao do anoitecer",
+        "сумерки", "фракция сумерек",
+        "alacakaranlık", "alacakaranlik", "alacakaranlık fraksiyonu"
+      ],
+      "heroes": [
+        { "name": "Belial", "file": "Nightfall Faction/Belial.png", "aliases": ["belial"] },
+        { "name": "Cecina", "file": "Nightfall Faction/Cecina.png", "aliases": ["cecina"] },
+        { "name": "Celina", "file": "Nightfall Faction/Celina.png", "aliases": ["celina"] },
+        { "name": "Cthylla", "file": "Nightfall Faction/Cthylla.png", "aliases": ["cthylla"] },
+        { "name": "Daphne", "file": "Nightfall Faction/Daphne.png", "aliases": ["daphne"] },
+        { "name": "Kataras", "file": "Nightfall Faction/Kataras.png", "aliases": ["kataras"] },
+        { "name": "Kerridia", "file": "Nightfall Faction/Kerridia.png", "aliases": ["kerridia"] },
+        { "name": "Klass", "file": "Nightfall Faction/Klass.png", "aliases": ["klass"] },
+        { "name": "Kyan", "file": "Nightfall Faction/Kyan.png", "aliases": ["kyan"] },
+        { "name": "Manggu", "file": "Nightfall Faction/Manggu.png", "aliases": ["manggu"] },
+        { "name": "Mirana", "file": "Nightfall Faction/Mirana.png", "aliases": ["mirana"] },
+        { "name": "Phyllis", "file": "Nightfall Faction/Phyllis.png", "aliases": ["phyllis"] },
+        { "name": "Reina", "file": "Nightfall Faction/Reina.png", "aliases": ["reina"] },
+        { "name": "Roger", "file": "Nightfall Faction/Roger.png", "aliases": ["roger"] },
+        { "name": "Rosalind", "file": "Nightfall Faction/Rosalind.png", "aliases": ["rosalind"] },
+        { "name": "Sparta", "file": "Nightfall Faction/Sparta.png", "aliases": ["sparta"] },
+        { "name": "Vorian", "file": "Nightfall Faction/Vorian.png", "aliases": ["vorian"] }
+      ]
+    },
+    "human": {
+      "display_name": "Human Faction",
+      "names": {
+        "EN": "Human Faction",
+        "DE": "Menschen-Fraktion",
+        "IT": "Fazione Umana",
+        "PT": "Facção Humana",
+        "RU": "Фракция Людей",
+        "TR": "İnsan Fraksiyonu"
+      },
+      "aliases": [
+        "human", "humans", "human faction",
+        "menschen", "menschen-fraktion",
+        "umana", "umani", "fazione umana",
+        "humana", "humanos", "facção humana", "faccao humana",
+        "люди", "фракция людей",
+        "insan", "i̇nsan", "insan fraksiyonu"
+      ],
+      "heroes": [
+        { "name": "Ailiya", "file": "Human Faction/Ailiya.png", "aliases": ["ailiya"] },
+        { "name": "Alvarez", "file": "Human Faction/Alvarez.png", "aliases": ["alvarez"] },
+        { "name": "Andrew", "file": "Human Faction/Andrew.png", "aliases": ["andrew"] },
+        { "name": "Deliger", "file": "Human Faction/Deliger.png", "aliases": ["deliger"] },
+        { "name": "Denise", "file": "Human Faction/Denise.png", "aliases": ["denise"] },
+        { "name": "Garuda", "file": "Human Faction/Garuda.png", "aliases": ["garuda"] },
+        { "name": "Geo", "file": "Human Faction/Geo.png", "aliases": ["geo"] },
+        { "name": "Luminar", "file": "Human Faction/Luminar.png", "aliases": ["luminar"] },
+        { "name": "Mafalda", "file": "Human Faction/Mafalda.png", "aliases": ["mafalda"] },
+        { "name": "Mileida", "file": "Human Faction/Mileida.png", "aliases": ["mileida"] },
+        { "name": "Natalie", "file": "Human Faction/Natalie.png", "aliases": ["natalie"] },
+        { "name": "Pediya", "file": "Human Faction/Pediya.png", "aliases": ["pediya"] },
+        { "name": "Porcelina", "file": "Human Faction/Porcelina.png", "aliases": ["porcelina"] },
+        { "name": "Romano", "file": "Human Faction/Romano.png", "aliases": ["romano"] },
+        { "name": "Ruthcarve", "file": "Human Faction/Ruthcarve.png", "aliases": ["ruthcarve"] },
+        { "name": "Silsa", "file": "Human Faction/Silsa.png", "aliases": ["silsa"] },
+        { "name": "Thea", "file": "Human Faction/Thea.png", "aliases": ["thea"] }
+      ]
+    },
+    "beastskin": {
+      "display_name": "Beastskin Faction",
+      "names": {
+        "EN": "Beastskin Faction",
+        "DE": "Tierhaut-Fraktion",
+        "IT": "Fazione Pellebestia",
+        "PT": "Facção Pele de Fera",
+        "RU": "Фракция Зверолюдей",
+        "TR": "Canavar Derisi Fraksiyonu"
+      },
+      "aliases": [
+        "beastskin", "beastskin faction",
+        "tierhaut", "tierhaut-fraktion",
+        "pellebestia", "fazione pellebestia",
+        "pele de fera", "facção pele de fera", "faccao pele de fera",
+        "зверолюди", "фракция зверолюдей",
+        "canavar derisi", "canavar derisi fraksiyonu"
+      ],
+      "heroes": [
+        { "name": "Ali", "file": "Beastskin Faction/Ali.png", "aliases": ["ali"] },
+        { "name": "Andal", "file": "Beastskin Faction/Andal.png", "aliases": ["andal"] },
+        { "name": "Anta", "file": "Beastskin Faction/Anta.png", "aliases": ["anta"] },
+        { "name": "Avi", "file": "Beastskin Faction/Avi.png", "aliases": ["avi"] },
+        { "name": "Avilia", "file": "Beastskin Faction/Avilia.png", "aliases": ["avilia"] },
+        { "name": "Calisto", "file": "Beastskin Faction/Calisto.png", "aliases": ["calisto"] },
+        { "name": "Chakiss", "file": "Beastskin Faction/Chakiss.png", "aliases": ["chakiss"] },
+        { "name": "Crystal", "file": "Beastskin Faction/Crystal.png", "aliases": ["crystal"] },
+        { "name": "Dicia", "file": "Beastskin Faction/Dicia.png", "aliases": ["dicia"] },
+        { "name": "Dragonic", "file": "Beastskin Faction/Dragonic.png", "aliases": ["dragonic"] },
+        { "name": "Fenixia", "file": "Beastskin Faction/Fenixia.png", "aliases": ["fenixia"] },
+        { "name": "Liddell", "file": "Beastskin Faction/Liddell.png", "aliases": ["liddell"] },
+        { "name": "Monica", "file": "Beastskin Faction/Monica.png", "aliases": ["monica"] },
+        { "name": "Rexar", "file": "Beastskin Faction/Rexar.png", "aliases": ["rexar"] },
+        { "name": "Ruby", "file": "Beastskin Faction/Ruby.png", "aliases": ["ruby"] },
+        { "name": "Saul", "file": "Beastskin Faction/Saul.png", "aliases": ["saul"] }
+      ]
+    }
+  }
+}
